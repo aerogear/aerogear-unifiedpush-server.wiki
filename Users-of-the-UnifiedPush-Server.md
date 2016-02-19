@@ -9,3 +9,4 @@ Here is a list of companies that are using the Unified Push Server. Add your pro
 * [FeedHenry](http://www.feedhenry.com/feedhenry-and-red-hat-pushing-ahead-with-integrations/)
 * [Atulsia] (http://www.atulsia.com)
 * [AHEAD iTec](http://www.ahead-itec.com)
+* [SkatGuru](http://www.skatguru.de)
