@@ -10,3 +10,4 @@ Here is a list of companies that are using the Unified Push Server. Add your pro
 * [Atulsia] (http://www.atulsia.com)
 * [AHEAD iTec](http://www.ahead-itec.com)
 * [SkatGuru](http://www.skatguru.de)
+* [Polarismedia](http://www.polarismedia.no)
