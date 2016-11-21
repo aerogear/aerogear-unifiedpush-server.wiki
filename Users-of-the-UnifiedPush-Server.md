@@ -12,3 +12,4 @@ Here is a list of companies that are using the Unified Push Server. Add your pro
 * [SkatGuru](http://www.skatguru.de)
 * [Polaris Media ASA](http://www.polarismedia.no)
 * [APA-IT](http://www.apa-it.at)
+* [\]init\[ AG für digitale Kommunikation](https://www.init.de/de)
