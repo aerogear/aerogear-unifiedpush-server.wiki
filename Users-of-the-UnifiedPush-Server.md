@@ -13,3 +13,4 @@ Here is a list of companies that are using the Unified Push Server. Add your pro
 * [Polaris Media ASA](http://www.polarismedia.no)
 * [APA-IT](http://www.apa-it.at)
 * [\]init\[ AG für digitale Kommunikation](https://www.init.de/de)
+* [Neodoo Microsystems](http://www.neodoo.es)
